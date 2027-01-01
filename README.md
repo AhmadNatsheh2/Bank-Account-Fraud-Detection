@@ -12,6 +12,7 @@
 | **Dataset, research design and experimental setup** | [Dataset and experimental design](#dataset-and-experimental-design) |
 | **Data preparation and leakage prevention** | [Preprocessing guide — actual operations, section names and audit results](docs/PREPROCESSING.md) |
 | **Hyperparameters and why the values were chosen** | [LR, DT, RF, SMOTE-NC, class weights and threshold selection](docs/HYPERPARAMETERS.md) |
+| **Direct source-code locations (LR, DT, RF)** | [Code reference — original snippets and notebook section/cell/line numbers](docs/CODE_REFERENCE.md) |
 | **Final results and winning models** | [Key test findings](#key-test-findings) · [Detailed optimized and matched results](docs/RESULTS_AND_LITERATURE.md) |
 | **Comparison with published research** | [Published study comparison](docs/RESULTS_AND_LITERATURE.md#3-comparison-against-prior-research) |
 | **ROC, precision–recall and F1 curves** | [How to read the actual curves](docs/RESULTS_AND_LITERATURE.md#how-to-read-the-actual-curves) |
