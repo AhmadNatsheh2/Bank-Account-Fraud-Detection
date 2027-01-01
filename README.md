@@ -1,7 +1,10 @@
 # Bank Account Fraud Detection (BAF)
 
-**Researcher and developer:** Ahmad Natsheh  
-**Academic supervisor:** Dr. Emma Qumsiyeh  
+| Role | Name |
+|---|---|
+| **Author, researcher and developer** | **Ahmad Natsheh** |
+| **Academic supervisor** | Dr. Emma Qumsiyeh |
+
 **Affiliation:** Faculty of Engineering and Information Technology, Palestine Ahliya University, Bethlehem, Palestine.
 
 This independent research project investigates whether combining **SMOTE-NC** and **class weighting** improves the detection of rare fraudulent bank-account applications. It compares classical ML models in **Python (scikit-learn)** and **Apache Spark (PySpark)** on the same chronologically partitioned BAF Base dataset.
