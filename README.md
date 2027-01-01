@@ -61,13 +61,35 @@ The following are **actual recorded notebook results** (rounded to four decimal 
 
 | Comparison | Metric winner | Engine/model/strategy | Precision | Recall | F1 | ROC-AUC | AP |
 |---|---|---|---:|---:|---:|---:|---:|
-| Optimized | Recall / ROC-AUC | Spark LR baseline | 0.2412 | 0.2934 | 0.2648 | 0.8895 | 0.1924 |
+| Optimized | Recall / ROC-AUC | Spark LR baseline | 0.2412 | 0.2934 | 0.2648 | 0.8895 | 0.1923 |
 | Optimized | F1 | Spark RF baseline | 0.2638 | 0.2815 | 0.2724 | 0.8797 | 0.1934 |
 | Optimized | AP | Python RF baseline | 0.2551 | 0.2829 | 0.2683 | 0.8827 | 0.1951 |
 | Optimized | Precision | Python LR CW | 0.2814 | 0.2367 | 0.2571 | 0.8894 | 0.1900 |
 | Matched | Recall | Python RF baseline | 0.2271 | 0.3340 | 0.2704 | 0.8756 | 0.1922 |
 
 The unmodified baseline achieved the highest AP and fraud F1 within all six model/engine groups in the **optimized** experiment. The matched experiment is reported separately. Class weighting and SMOTE-NC did not consistently improve generalization. Higher recall can increase the false-positive burden. AP (average precision) and trapezoidal PR-AUC are not interchangeable.
+
+## Comparison with published BAF research
+
+The comparisons below show published results against a specified **actual model and configuration** from this project. The figures do not imply an identical experimental protocol.
+
+| Prior study/model | Ours (optimized unless stated) | Recall: prior → ours | Precision: prior → ours | F1: prior → ours | AP: prior → ours | Observed comparison |
+|---|---|---:|---:|---:|---:|---|
+| [Sun et al. (2025)](https://www.mdpi.com/2079-3197/13/12/290) — LR | Spark LR baseline | 0.01 → 0.2934 | 0.46 → 0.2412 | 0.01 → 0.2648 | — → 0.1923 | Higher recall and F1; lower precision. |
+| [Sun et al. (2025)](https://www.mdpi.com/2079-3197/13/12/290) — RF (weighted) | Python RF baseline | 0.06 → 0.2829 | 0.24 → 0.2551 | 0.10 → 0.2683 | — → 0.1951 | Higher recall, F1 and precision; different training strategy. |
+| [Sun et al. (2025)](https://www.mdpi.com/2079-3197/13/12/290) — GRU | Spark RF baseline | 0.78 → 0.2815 | 0.05 → 0.2638 | 0.09 → 0.2724 | — → 0.1934 | Higher precision and F1; GRU detects more fraud; different architecture. |
+|  [Qiu & Yang (2026 online; 2027 issue)](https://www.mdpi.com/2227-7390/15/1/37) — LR original | Spark LR baseline | 0.459 → 0.2934 | 0.160 → 0.2412 | 0.237 → 0.2648 | 0.187 → 0.1923 | Higher AP, precision and F1; lower recall. |
+|  [Qiu & Yang (2026 online; 2027 issue)](https://www.mdpi.com/2227-7390/15/1/37) — RF original | Python RF baseline | 0.541 → 0.2829 | 0.117 → 0.2551 | 0.192 → 0.2683 | 0.180 → 0.1951 | Higher AP, precision and F1; lower recall. |
+| [Bhuiyan et al. (2026)](https://www.mdpi.com/2674-1032/5/3/77) — LR weighted | Spark LR CW | 0.784225 → 0.2395 | 0.043081 → 0.2734 | 0.081675 → 0.2553 | — → 0.1900 | Higher precision and F1; substantially lower recall. |
+| [Bhuiyan et al. (2026)](https://www.mdpi.com/2674-1032/5/3/77) — RF | Python RF baseline | 0.000907 → 0.2829 | 0.400000 → 0.2551 | 0.001809 → 0.2683 | — → 0.1951 | Higher recall and F1; lower precision. |
+| [Alhashmi et al. (2023)](https://doi.org/10.48084/etasr.6401) — LR | Spark LR baseline | 0.70 → 0.2934 | 0.65 → 0.2412 | 0.68 → 0.2648 | — → 0.1923 | Lower reported precision, recall and F1. |
+| [Alhashmi et al. (2023)](https://doi.org/10.48084/etasr.6401) — RF | Python RF baseline | 0.80 → 0.2829 | 0.75 → 0.2551 | 0.77 → 0.2683 | — → 0.1951 | Lower reported precision, recall and F1. |
+| [Martins et al. (2024 preprint)](https://arxiv.org/abs/2408.12989) — CART @ 1% FPR | Python DT baseline (FPR 1.76%) | 0.160 → 0.2745 | — → 0.1892 | — → 0.2240 | — → 0.1301 | Higher observed recall, but at higher FPR; no equal-FPR superiority claim. |
+| [Martins et al. (2024 preprint)](https://arxiv.org/abs/2408.12989) — CART + RIFF @ 1% FPR | Python DT baseline (FPR 1.76%) | 0.184 → 0.2745 | — → 0.1892 | — → 0.2240 | — → 0.1301 | Higher observed recall, but at higher FPR; no equal-FPR superiority claim. |
+
+For the complete comparison (including CW and SMOTE-NC), source table numbers, threshold differences, full metrics and the interpretation of the original curves, see **[Results, literature comparison and curve interpretation](docs/RESULTS_AND_LITERATURE.md)**.
+
+A higher recall at a different FPR or threshold is not a controlled win. Qiu & Yang optimized recall under a validation FPR constraint, while this project optimized validation fraud F1. Their LR and RF baseline recall is higher; our selected baseline F1 and AP are higher. Alhashmi et al. reported higher precision, recall and F1. Martins et al. used 1% FPR; our DT was not evaluated at that exact FPR. No external comparison establishes statistical superiority, and the matched RF results are reported separately.
 
 ### Computational performance
 
@@ -95,7 +117,26 @@ The plots below are extracted from the saved executed notebook. They compare val
 | ![DT ROC/PR](figures/original/original_DT_ROC_PR.png) | ![DT ROC/PR](figures/matched/matched_DT_ROC_PR.png) |
 | ![RF ROC/PR](figures/original/original_RF_ROC_PR.png) | ![RF ROC/PR](figures/matched/matched_RF_ROC_PR.png) |
 
-See the `figures/` directory for all saved plots, including confusion matrices, validation/test comparisons and timing.
+### How to read the actual curves
+
+- Top row: validation. Bottom row: held-out test. Left: ROC. Right: precision–recall (PR).
+- Solid lines = Python; dashed = Spark. Blue = Baseline, green = Class Weighting, orange = SMOTE-NC, red = Hybrid.
+- **ROC:** the x-axis is the false positive rate (FPR), the y-axis is the true positive rate (recall). A curve nearer the top-left is better; the gray diagonal represents random ranking. ROC-AUC evaluates ranking over all thresholds, not the fraction of fraud detected at the deployed threshold.
+- **PR:** the x-axis is recall and the y-axis is precision. Higher curves are desirable because they sustain precision while detecting more fraud. The gray horizontal line is the positive-class prevalence (1.34% on validation; 1.47% on test). It is a random-ranking reference, not a chosen classification threshold.
+- Moving along a curve changes the score threshold. Lowering the threshold generally increases recall and false positives; precision may decrease, but is not necessarily monotonic. The chosen operational point comes from maximizing fraud-class F1 on validation, then applying that frozen threshold to the test set.
+- The ROC legends report ROC-AUC; PR legends report **trapezoidal PR-AUC**, not average precision (AP). Both quantify ranking; AP, used in configuration selection, uses recall increments weighted by precision. A higher area does not guarantee a better precision, recall or F1 at the selected threshold.
+
+### What the observed curves show
+
+- **LR:** the optimized Spark baseline has the highest LR test ROC-AUC (0.8895), PR-AUC (0.1920) and AP (0.1923); the optimized Python baseline is very close. The green CW curves remain competitive in ranking, but their selected test recalls are lower than their respective baselines. The blue baseline delivers the highest fraud F1 in each optimized LR engine.
+- **DT:** the step-like structure is expected because a single tree gives records in the same leaf the same score. Python SMOTE-NC has slightly higher test ROC-AUC (0.8338) than Python baseline (0.8328), yet baseline wins on AP (0.1301) and F1 (0.2240). Python Hybrid detects more fraud (recall 0.2899) but incurs 2,345 false positives versus 1,680 for baseline.
+- **RF:** optimized Python baseline leads on AP (0.1951) and trapezoidal PR-AUC (0.1947). Optimized Spark baseline leads on fraud F1 (0.2724), with 402 detected fraud cases and 1,122 false positives. The matched Python RF baseline achieves the highest recall (0.3340; 477 of 1,428), but at lower precision (0.2271) and higher FPR (1.70%) than its optimized counterpart.
+
+**Interpretation:** The baseline strategies provide the strongest overall optimized AP/F1 trade-off. Resampling and class weights can change scores and the appropriate threshold; they do not automatically improve minority-class ranking or operating-point recall. Similar ROC curves may hide important differences in precision on a rare-fraud dataset.
+
+![Fraud-class F1 comparison](figures/original/original_F1_comparison.png)
+
+The F1 plot shows the validation-selected threshold results on each split, not the maximum F1 selected from the test scores. See the **[full curve guide and study comparison](docs/RESULTS_AND_LITERATURE.md)** for the recall and precision plots, confusion matrices and computational interpretation. The `figures/` directory retains all saved plots.
 
 ## Repository contents and reproduction
 
