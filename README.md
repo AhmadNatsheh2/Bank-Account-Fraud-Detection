@@ -6,7 +6,7 @@
 
 This independent research project investigates whether combining **SMOTE-NC** and **class weighting** improves the detection of rare fraudulent bank-account applications. It compares classical ML models in **Python (scikit-learn)** and **Apache Spark (PySpark)** on the same chronologically partitioned BAF Base dataset.
 
-> The project was developed by Ahmad Natsheh under academic supervision. ChatGPT was used for AI-assisted development (Vibe Coding), including coding assistance, debugging and documentation. It is not a research author or supervisor.
+> The project was developed by Ahmad Natsheh under academic supervision. ChatGPT was used for AI-assisted development (Vibe Coding), including coding assistance, debugging and documentation. ChatGPT is not an author or co-author of this research, nor is it an academic supervisor.
 
 ## Dataset and experimental design
 
