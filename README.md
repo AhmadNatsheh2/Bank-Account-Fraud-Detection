@@ -5,6 +5,20 @@
 | **Author, researcher and developer** | **Ahmad Natsheh** |
 | **Academic supervisor** | Dr. Emma Qumsiyeh |
 
+## Review index
+
+| Topic | Where to review |
+|---|---|
+| **Dataset, research design and experimental setup** | [Dataset and experimental design](#dataset-and-experimental-design) |
+| **Data preparation and leakage prevention** | [Preprocessing guide — actual operations, section names and audit results](docs/PREPROCESSING.md) |
+| **Hyperparameters and why the values were chosen** | [LR, DT, RF, SMOTE-NC, class weights and threshold selection](docs/HYPERPARAMETERS.md) |
+| **Final results and winning models** | [Key test findings](#key-test-findings) · [Detailed optimized and matched results](docs/RESULTS_AND_LITERATURE.md) |
+| **Comparison with published research** | [Published study comparison](docs/RESULTS_AND_LITERATURE.md#3-comparison-against-prior-research) |
+| **ROC, precision–recall and F1 curves** | [How to read the actual curves](docs/RESULTS_AND_LITERATURE.md#how-to-read-the-actual-curves) |
+| **Confusion matrices and fraud detection trade-offs** | [Operating-point metrics and confusion matrices](docs/RESULTS_AND_LITERATURE.md#5-operating-point-metrics-and-confusion-matrices) |
+| **Python vs Spark speed and memory** | [Computational performance](#computational-performance) |
+| **Code and original recorded results** | [Colab notebook](BAF_Final_Integrated_LR_DT_RF.ipynb) · [Recorded results](results/) · [Saved curves and figures](figures/) |
+
 **Affiliation:** Faculty of Engineering and Information Technology, Palestine Ahliya University, Bethlehem, Palestine.
 
 This independent research project investigates whether combining **SMOTE-NC** and **class weighting** improves the detection of rare fraudulent bank-account applications. It compares classical ML models in **Python (scikit-learn)** and **Apache Spark (PySpark)** on the same chronologically partitioned BAF Base dataset.
@@ -26,6 +40,8 @@ This independent research project investigates whether combining **SMOTE-NC** an
 | Test | 7 | 96,843 | 1,428 |
 
 ### Processing and leakage prevention
+
+**For detailed review:** [Data preparation, imbalance treatment and leakage checks](docs/PREPROCESSING.md), with actual notebook section names, all implemented preprocessing steps, missing-value and outlier audits, synthetic-sample repairs, class weighting, exact overlap results and LR linearity diagnostics.
 
 1. Verify the dataset schema, label distribution, months and SHA-256; use the Base variant only.
 2. Split by time before fitting preprocessing. Exclude the target and conservatively excluded fields; remove constant predictors using training only.
