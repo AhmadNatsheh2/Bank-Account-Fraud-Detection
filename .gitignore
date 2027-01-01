@@ -1,0 +1,23 @@
+# Local dataset and run artifacts (not distributed)
+Base.csv
+01_Raw_Data/
+BAF_Research/
+rebuilt_runs/
+decision_tree_runs/
+runs/
+checkpoints/
+models/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.parquet
+*.zip
+*.pptx
+.env
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/

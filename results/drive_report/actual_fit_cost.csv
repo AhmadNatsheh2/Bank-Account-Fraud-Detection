@@ -1,0 +1,4 @@
+scope,engine,actual_fit_calls,actual_fit_seconds,peak_RSS_MiB
+matched_additional,python,11,625.9384452150007,1940.93359375
+original,python,46,1231.9835398600003,3246.48828125
+original,spark,46,5753.473902974003,5943.7109375

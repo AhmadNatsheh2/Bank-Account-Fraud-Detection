@@ -44,6 +44,14 @@ The optimized experiment used 88 planned configurations, 92 recorded fits and 24
 - RF: supplementary validation search over 25, 50 and 100 trees; depth and leaf size inherited from the chosen DT in each engine. Both use Gini, bootstrap and square-root feature subsampling concepts.
 - Choices reflect a finite experimental budget, not proof of a global optimum.
 
+**Selected optimized parameters:** Python LR C=0.01; Spark LR regParam=0.00001 (pure L2 in both); Python DT/RF depth 10 and minimum leaf 50; Spark DT/RF depth 15 and minimum leaf 5; RF 100 trees in both.
+
+For a complete explanation of L2, C, regParam, solver settings, DT/RF growth limits, SMOTE-NC K and ratio, class weighting, decision thresholds, the actual search results and the reasons behind each selected value, see **[Hyperparameter selection and interpretation](docs/HYPERPARAMETERS.md)**.
+
+![Actual Python hyperparameter search curves](figures/diagnostics/overfitting_python.png)
+
+![Actual Spark hyperparameter search curves](figures/diagnostics/overfitting_spark.png)
+
 ## Key test findings
 
 The following are **actual recorded notebook results** (rounded to four decimal places), not estimates or new training.
