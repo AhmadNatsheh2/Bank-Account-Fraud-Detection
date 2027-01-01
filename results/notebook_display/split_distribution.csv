@@ -1,0 +1,4 @@
+split,rows,fraud,legitimate,fraud_rate
+train,794989,8151,786838,0.010253
+validation,108168,1450,106718,0.013405
+test,96843,1428,95415,0.014746

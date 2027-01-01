@@ -1,0 +1,16 @@
+Unnamed: 0,column,feature,additional_scale
+0,f000,name_email_similarity,0.543236
+1,f001,prev_address_months_count,36.375868
+2,f002,current_address_months_count,0.808542
+3,f003,days_since_request,276.179776
+4,f004,intended_balcon_amount,12.0281
+5,f005,zip_count_4w,0.916551
+6,f006,velocity_6h,0.727563
+7,f007,velocity_24h,0.731195
+8,f008,velocity_4w,0.684731
+9,f009,bank_branch_count_8w,16.694592
+10,f010,date_of_birth_distinct_emails_4w,0.737866
+11,f011,credit_risk_score,0.724367
+12,f012,bank_months_count,0.498668
+13,f013,proposed_credit_limit,1.609626
+14,f014,session_length_in_minutes,1.421516

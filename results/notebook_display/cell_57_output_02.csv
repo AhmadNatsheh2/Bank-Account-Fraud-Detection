@@ -1,0 +1,9 @@
+Unnamed: 0,model,strategy,python_AP,spark_AP,python_F1,spark_F1,python_fit_seconds,spark_fit_seconds,fit_speedup_python_over_spark,python_prediction_seconds,spark_prediction_seconds,prediction_speedup,same_recorded_training_session,same_recorded_test_session,python_params,spark_params
+0,DT,baseline,0.130084,0.120819,0.224,0.204967,24.341602,11.099045,2.193126,0.009246,0.632447,0.01462,True,True,"{'max_depth': 10, 'min_samples_leaf': 50}","{'maxDepth': 15, 'minInstancesPerNode': 5}"
+1,DT,hybrid,0.101174,0.105298,0.197755,0.184137,25.721751,13.376665,1.922882,0.010522,0.484593,0.021712,True,True,"{'max_depth': 10, 'min_samples_leaf': 50}","{'maxDepth': 15, 'minInstancesPerNode': 5}"
+2,DT,smote,0.116492,0.09186,0.209815,0.183941,26.673446,12.74752,2.092442,0.010404,0.456948,0.022769,True,True,"{'max_depth': 10, 'min_samples_leaf': 50}","{'maxDepth': 15, 'minInstancesPerNode': 5}"
+3,DT,weights,0.115322,0.069813,0.205717,0.164523,25.959192,10.890697,2.383612,0.009891,0.524788,0.018847,True,True,"{'max_depth': 10, 'min_samples_leaf': 50}","{'maxDepth': 15, 'minInstancesPerNode': 5}"
+4,LR,baseline,0.191459,0.19235,0.264102,0.264771,1.8239,7.285335,0.250352,0.04398,1.293715,0.033995,True,True,{'C': 0.01},{'regParam': 1e-05}
+5,LR,hybrid,0.159983,0.160132,0.195633,0.196216,6.067839,9.577547,0.633548,0.022713,0.495852,0.045805,True,True,{'C': 0.01},{'regParam': 1e-05}
+6,LR,smote,0.147265,0.145347,0.222501,0.217868,4.42857,8.331156,0.531567,0.022124,0.507994,0.043553,True,True,{'C': 0.01},{'regParam': 1e-05}
+7,LR,weights,0.190033,0.18999,0.257132,0.255319,5.569585,7.235009,0.76981,0.025178,0.793338,0.031736,True,True,{'C': 0.01},{'regParam': 1e-05}

@@ -1,0 +1,3 @@
+engine,trials,accepted,best_AP,mean_AP,best_trial,best_params,total_fit_seconds,total_trial_seconds,peak_RSS_MiB,session_ids
+python,12,12,0.10189422670366324,0.0783054457764799,trials/python_DT_baseline_grid_09,"{""max_depth"": 10, ""min_samples_leaf"": 50}",331.06268798799965,335.9408552289992,1903.50390625,9eee07d2055a4ab185caa1d15171c6b1
+spark,12,12,0.09162581902032194,0.06684422103761499,trials/spark_DT_baseline_grid_02,"{""maxDepth"": 15, ""minInstancesPerNode"": 5}",119.15378165800212,181.69957557199996,3338.25,9eee07d2055a4ab185caa1d15171c6b1

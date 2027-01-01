@@ -1,0 +1,11 @@
+Unnamed: 0,engine,strategy,feature,AP_drop,AP_drop_std,F1_drop,decision_change_pct
+20,python,smote,housing_status,0.041528,0.004203,0.061474,2.057725
+25,python,smote,device_os,0.036883,0.002454,0.044987,2.08398
+23,python,smote,has_other_cards,0.026115,0.003236,0.027595,1.032098
+1,python,smote,prev_address_months_count,0.021789,0.001874,0.02617,0.869019
+26,python,smote,keep_alive_session,0.019285,0.001856,0.022726,1.214037
+15,python,smote,income,0.019089,0.003564,0.025064,1.612307
+21,python,smote,phone_home_valid,0.018378,0.003347,0.024301,1.456808
+19,python,smote,email_is_free,0.014563,0.002484,0.01546,1.142112
+17,python,smote,payment_type,0.013153,0.002932,0.013278,1.098107
+4,python,smote,intended_balcon_amount,0.010158,0.001918,0.010232,0.526403

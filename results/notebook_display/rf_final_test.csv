@@ -1,0 +1,9 @@
+engine,strategy,params,test_AP,test_F1,test_precision,test_recall,test_ROC_AUC,test_MCC,test_FPR,train_seconds,test_prediction_seconds,train_peak_rss_mb
+python,baseline,"{'max_depth': 10, 'min_samples_leaf': 50, 'n_e...",0.195086,0.26826,0.255051,0.282913,0.882665,0.257089,0.012367,89.476786,0.504056,1555.453125
+python,weights,"{'max_depth': 10, 'min_samples_leaf': 50, 'n_e...",0.168526,0.236525,0.216107,0.261204,0.876283,0.225042,0.01418,85.316832,0.4521,1572.074219
+python,smote,"{'max_depth': 10, 'min_samples_leaf': 50, 'n_e...",0.152142,0.232769,0.204787,0.269608,0.877536,0.221843,0.015668,96.992467,0.502773,1694.8125
+python,hybrid,"{'max_depth': 10, 'min_samples_leaf': 50, 'n_e...",0.128884,0.210457,0.198388,0.22409,0.859257,0.198289,0.013551,100.373228,0.461905,1718.167969
+spark,baseline,"{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",0.193415,0.272358,0.26378,0.281513,0.879716,0.261251,0.011759,1039.926222,8.952754,4497.519531
+spark,weights,"{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",0.146661,0.230078,0.206455,0.259804,0.864541,0.218699,0.014945,1058.821442,21.473014,4460.027344
+spark,smote,"{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",0.146777,0.228261,0.21,0.25,0.874332,0.216537,0.014075,1361.259616,14.558696,5943.710938
+spark,hybrid,"{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",0.113762,0.188374,0.169368,0.212185,0.848235,0.175991,0.015574,1225.450319,24.318696,4600.101562

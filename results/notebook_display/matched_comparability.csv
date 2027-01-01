@@ -1,0 +1,13 @@
+model,strategy,rows,weight_sum,python_params,spark_params,rf_max_features,reuse
+LR,baseline,794989,794989.0,{'C': 0.12578790398357712},{'regParam': 1e-05},,False
+LR,weights,794989,794989.0,{'C': 0.12578790398357712},{'regParam': 1e-05},,False
+LR,smote,865521,865521.0,{'C': 0.11553734686968889},{'regParam': 1e-05},,False
+LR,hybrid,865521,4234577.0,{'C': 0.023615109412675618},{'regParam': 1e-05},,False
+DT,baseline,794989,794989.0,"{'max_depth': 15, 'min_samples_leaf': 5}","{'maxDepth': 15, 'minInstancesPerNode': 5}",,True
+DT,weights,794989,794989.0,"{'max_depth': 15, 'min_samples_leaf': 5}","{'maxDepth': 15, 'minInstancesPerNode': 5}",,False
+DT,smote,865521,865521.0,"{'max_depth': 15, 'min_samples_leaf': 5}","{'maxDepth': 15, 'minInstancesPerNode': 5}",,False
+DT,hybrid,865521,4234577.0,"{'max_depth': 15, 'min_samples_leaf': 5}","{'maxDepth': 15, 'minInstancesPerNode': 5}",,False
+RF,baseline,794989,794989.0,"{'max_depth': 15, 'min_samples_leaf': 5, 'n_es...","{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",10.0,False
+RF,weights,794989,794989.0,"{'max_depth': 15, 'min_samples_leaf': 5, 'n_es...","{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",10.0,False
+RF,smote,865521,865521.0,"{'max_depth': 15, 'min_samples_leaf': 5, 'n_es...","{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",10.0,False
+RF,hybrid,865521,4234577.0,"{'max_depth': 15, 'min_samples_leaf': 5, 'n_es...","{'maxDepth': 15, 'minInstancesPerNode': 5, 'nu...",10.0,False

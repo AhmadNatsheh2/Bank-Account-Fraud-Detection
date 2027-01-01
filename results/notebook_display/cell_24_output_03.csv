@@ -1,0 +1,15 @@
+Unnamed: 0,stage,local_cache_hit,seconds,bytes
+0,encoded_train,False,0.064374,39598389
+1,encoded_validation,False,0.01354,6491785
+2,encoded_test,False,0.010822,5735865
+3,smote_fixed_s10_k5,False,0.083917,45627229
+4,smote_fixed_s10_k10,False,0.071555,45599125
+5,smote_fixed_s100_k5,False,0.15363,97071382
+6,smote_fixed_s100_k10,False,0.155445,96721016
+7,lr_encoded_train,False,0.065663,39596174
+8,lr_encoded_validation,False,0.011724,6490385
+9,lr_encoded_test,False,0.011022,5729897
+10,lr_smote_fixed_s10_k5,False,0.073084,45624889
+11,lr_smote_fixed_s10_k10,False,0.0736,45596881
+12,lr_smote_fixed_s100_k5,False,0.160024,97063373
+13,lr_smote_fixed_s100_k10,False,0.181327,96711446

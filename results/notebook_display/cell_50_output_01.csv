@@ -1,0 +1,11 @@
+Unnamed: 0,engine,strategy,feature,AP_drop,AP_drop_std,F1_drop,decision_change_pct
+20,python,baseline,housing_status,0.04599,0.005034,0.051256,1.723985
+25,python,baseline,device_os,0.04034,0.00345,0.036777,1.72454
+1,python,baseline,prev_address_months_count,0.032658,0.001771,0.029322,0.782302
+21,python,baseline,phone_home_valid,0.025215,0.002318,0.02413,1.269876
+23,python,baseline,has_other_cards,0.022578,0.00427,0.019579,0.755676
+26,python,baseline,keep_alive_session,0.017968,0.002042,0.018197,0.970897
+15,python,baseline,income,0.015176,0.002529,0.013312,1.007877
+0,python,baseline,name_email_similarity,0.014912,0.002196,0.018687,1.180756
+19,python,baseline,email_is_free,0.013316,0.002125,0.014609,0.83999
+16,python,baseline,customer_age,0.012037,0.001224,0.011136,0.651394

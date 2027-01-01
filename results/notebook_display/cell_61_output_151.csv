@@ -1,0 +1,8 @@
+Unnamed: 0.1,Unnamed: 0,python,spark
+0,data_load_seconds,10.802344,317.668828
+1,train_seconds,1857.921985,5753.473903
+2,validation_seconds,6.205913,89.597048
+3,train_score_seconds,41.602494,523.729245
+4,threshold_and_metrics_seconds,9.655307,7.571104
+5,model_save_seconds,4.586507,24.741908
+6,result_save_seconds,3.470854,2.863929

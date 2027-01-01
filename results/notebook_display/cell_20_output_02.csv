@@ -1,0 +1,19 @@
+Unnamed: 0,feature,total_variation
+0,income,0.240958
+1,customer_age,0.113274
+2,payment_type,0.094128
+3,employment_status,0.159623
+4,email_is_free,0.108217
+5,housing_status,0.157522
+6,phone_home_valid,0.141005
+7,phone_mobile_valid,0.110208
+8,has_other_cards,0.077647
+9,foreign_request,0.050026
+10,device_os,0.203882
+11,keep_alive_session,0.105004
+12,device_distinct_emails_8w,0.107739
+13,prev_address_months_count__missing,0.018093
+14,current_address_months_count__missing,0.001104
+15,intended_balcon_amount__missing,0.028006
+16,bank_months_count__missing,0.035341
+17,session_length_in_minutes__missing,0.001595

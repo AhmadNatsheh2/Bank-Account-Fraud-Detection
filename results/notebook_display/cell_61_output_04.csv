@@ -1,0 +1,14 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,PYTHON_validation_balanced_accuracy,SPARK_validation_balanced_accuracy,PYTHON_test_balanced_accuracy,SPARK_test_balanced_accuracy
+model,strategy,Unnamed: 2_level_1,Unnamed: 3_level_1,Unnamed: 4_level_1,Unnamed: 5_level_1
+DT,baseline,0.618349,0.614884,0.628451,0.626748
+DT,hybrid,0.62009,0.598249,0.63267,0.595828
+DT,smote,0.611528,0.606978,0.616521,0.603867
+DT,weights,0.628202,0.622995,0.62469,0.606362
+LR,baseline,0.64898,0.657114,0.63534,0.639802
+LR,hybrid,0.603055,0.601811,0.575088,0.574822
+LR,smote,0.634495,0.624613,0.616921,0.608269
+LR,weights,0.633273,0.637465,0.613825,0.614984
+RF,baseline,0.630652,0.61938,0.635273,0.634877
+RF,hybrid,0.622769,0.618084,0.605269,0.598305
+RF,smote,0.632811,0.621829,0.62697,0.617962
+RF,weights,0.637049,0.647284,0.623512,0.622429

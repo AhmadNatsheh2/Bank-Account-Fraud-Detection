@@ -1,0 +1,17 @@
+engine,model,strategy,data_key,params,threshold,validation_AP,validation_F1,iteration_cap
+python,LR,baseline,original,{'C': 0.01},0.074066,0.161916,0.235808,1000.0
+python,LR,weights,original,{'C': 0.01},0.903089,0.160934,0.23714,1000.0
+python,LR,smote,s10_k5,{'C': 0.01},0.43727,0.122537,0.202892,1000.0
+python,LR,hybrid,s10_k5,{'C': 0.01},0.991769,0.130672,0.213342,1000.0
+python,DT,baseline,original,"{'max_depth': 10, 'min_samples_leaf': 50}",0.098712,0.101894,0.182885,
+python,DT,weights,original,"{'max_depth': 10, 'min_samples_leaf': 50}",0.907246,0.094866,0.177903,
+python,DT,smote,s10_k5,"{'max_depth': 10, 'min_samples_leaf': 50}",0.509714,0.096256,0.18329,
+python,DT,hybrid,s10_k5,"{'max_depth': 10, 'min_samples_leaf': 50}",0.990466,0.08701,0.169641,
+spark,LR,baseline,original,{'regParam': 1e-05},0.074318,0.163027,0.240676,1000.0
+spark,LR,weights,original,{'regParam': 1e-05},0.901641,0.160895,0.239477,1000.0
+spark,LR,smote,s10_k5,{'regParam': 1e-05},0.471385,0.120683,0.20093,1000.0
+spark,LR,hybrid,s10_k5,{'regParam': 1e-05},0.991883,0.130618,0.213014,1000.0
+spark,DT,baseline,original,"{'maxDepth': 15, 'minInstancesPerNode': 5}",0.061644,0.091626,0.16796,
+spark,DT,weights,original,"{'maxDepth': 15, 'minInstancesPerNode': 5}",0.923636,0.068673,0.164936,
+spark,DT,smote,s10_k5,"{'maxDepth': 15, 'minInstancesPerNode': 5}",0.6,0.082579,0.173579,
+spark,DT,hybrid,s10_k5,"{'maxDepth': 15, 'minInstancesPerNode': 5}",0.992569,0.093808,0.175021,

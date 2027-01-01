@@ -1,0 +1,11 @@
+Unnamed: 0,engine,strategy,feature,AP_drop,AP_drop_std,F1_drop,decision_change_pct
+20,spark,smote,housing_status,0.040588,0.004112,0.064056,1.857481
+25,spark,smote,device_os,0.036036,0.002373,0.046784,1.934583
+23,spark,smote,has_other_cards,0.026118,0.003205,0.028537,0.944827
+1,spark,smote,prev_address_months_count,0.021226,0.001889,0.027283,0.786
+26,spark,smote,keep_alive_session,0.018894,0.001868,0.026255,1.120294
+15,spark,smote,income,0.018453,0.003691,0.025884,1.483988
+21,spark,smote,phone_home_valid,0.018017,0.003171,0.024332,1.31684
+17,spark,smote,payment_type,0.014925,0.002921,0.014567,1.176133
+19,spark,smote,email_is_free,0.014037,0.002402,0.017259,1.063901
+4,spark,smote,intended_balcon_amount,0.012,0.002131,0.013849,0.534354

@@ -1,0 +1,17 @@
+Unnamed: 0,engine,params,status,validation_AP,threshold,validation_F1,train_seconds,fit_attempt_count
+2,python,{'C': 0.01},accepted,0.161916,0.074066,0.235808,1.8239,1
+3,python,{'C': 0.1},accepted,0.1607,0.075976,0.23671,1.506306,1
+6,python,{'C': 100.0},accepted,0.160647,0.084961,0.237091,1.528905,1
+7,python,{'C': 1000.0},accepted,0.160647,0.084962,0.237091,1.50521,1
+5,python,{'C': 10.0},accepted,0.160645,0.084959,0.237091,1.539106,1
+4,python,{'C': 1.0},accepted,0.160643,0.084939,0.237091,1.554066,1
+1,python,{'C': 0.001},accepted,0.15836,0.067635,0.234677,1.881123,1
+0,python,{'C': 0.0001},accepted,0.131876,0.035307,0.208422,1.283167,1
+35,spark,{'regParam': 1e-05},accepted,0.163027,0.074318,0.240676,7.285335,1
+36,spark,{'regParam': 1e-06},accepted,0.162931,0.073803,0.241082,7.551164,1
+37,spark,{'regParam': 0.0},accepted,0.162848,0.073714,0.240905,7.397028,1
+34,spark,{'regParam': 0.0001},accepted,0.162786,0.073112,0.237475,9.796105,1
+33,spark,{'regParam': 0.001},accepted,0.159566,0.075973,0.234828,11.750214,1
+32,spark,{'regParam': 0.01},accepted,0.136115,0.043378,0.212522,16.747117,1
+31,spark,{'regParam': 0.1},accepted,0.106269,0.015231,0.181358,13.42507,1
+30,spark,{'regParam': 1.0},accepted,0.102368,0.01071,0.176078,14.078412,1

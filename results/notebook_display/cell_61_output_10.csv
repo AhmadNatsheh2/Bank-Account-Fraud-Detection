@@ -1,0 +1,14 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,PYTHON_validation_recall,SPARK_validation_recall,PYTHON_test_recall,SPARK_test_recall
+model,strategy,Unnamed: 2_level_1,Unnamed: 3_level_1,Unnamed: 4_level_1,Unnamed: 5_level_1
+DT,baseline,0.257931,0.253793,0.27451,0.27451
+DT,hybrid,0.265517,0.213103,0.289916,0.207283
+DT,smote,0.242069,0.233793,0.25,0.22619
+DT,weights,0.282069,0.273793,0.269608,0.237395
+LR,baseline,0.316552,0.333793,0.283613,0.293417
+LR,hybrid,0.217241,0.214483,0.156863,0.156162
+LR,smote,0.290345,0.268276,0.248599,0.229692
+LR,weights,0.281379,0.290345,0.236695,0.239496
+RF,baseline,0.275172,0.251034,0.282913,0.281513
+RF,hybrid,0.264138,0.257241,0.22409,0.212185
+RF,smote,0.284138,0.26,0.269608,0.25
+RF,weights,0.291724,0.316552,0.261204,0.259804

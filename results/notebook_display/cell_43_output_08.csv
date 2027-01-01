@@ -1,0 +1,11 @@
+Unnamed: 0,engine,model,trial,params,leaf_group,train_AP,validation_AP,train_minus_validation_AP,potential_overfit_vs_previous,previous_trial
+2,python,DT,trials/python_DT_baseline_grid_02,"{'max_depth': 15, 'min_samples_leaf': 5}",5,0.360409,0.062488,0.297921,True,trials/python_DT_baseline_grid_01
+3,python,DT,trials/python_DT_baseline_grid_03,"{'max_depth': 20, 'min_samples_leaf': 5}",5,0.503208,0.045086,0.458122,True,trials/python_DT_baseline_grid_02
+6,python,DT,trials/python_DT_baseline_grid_06,"{'max_depth': 15, 'min_samples_leaf': 20}",20,0.237316,0.074379,0.162936,True,trials/python_DT_baseline_grid_05
+7,python,DT,trials/python_DT_baseline_grid_07,"{'max_depth': 20, 'min_samples_leaf': 20}",20,0.284567,0.06392,0.220647,True,trials/python_DT_baseline_grid_06
+10,python,DT,trials/python_DT_baseline_grid_10,"{'max_depth': 15, 'min_samples_leaf': 50}",50,0.181543,0.089856,0.091687,True,trials/python_DT_baseline_grid_09
+11,python,DT,trials/python_DT_baseline_grid_11,"{'max_depth': 20, 'min_samples_leaf': 50}",50,0.201125,0.083965,0.117161,True,trials/python_DT_baseline_grid_10
+23,spark,DT,trials/spark_DT_baseline_grid_03,"{'maxDepth': 20, 'minInstancesPerNode': 5}",5,0.366426,0.078191,0.288235,True,trials/spark_DT_baseline_grid_02
+27,spark,DT,trials/spark_DT_baseline_grid_07,"{'maxDepth': 20, 'minInstancesPerNode': 20}",20,0.09946,0.077498,0.021962,True,trials/spark_DT_baseline_grid_06
+38,spark,LR,trials/spark_LR_baseline_grid_06,{'regParam': 1e-06},0,0.141172,0.162931,-0.021759,True,trials/spark_LR_baseline_grid_05
+39,spark,LR,trials/spark_LR_baseline_grid_07,{'regParam': 0.0},0,0.141178,0.162848,-0.02167,True,trials/spark_LR_baseline_grid_06

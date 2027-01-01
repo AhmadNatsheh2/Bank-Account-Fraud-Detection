@@ -1,0 +1,12 @@
+Unnamed: 0,column,meaning
+0,f000,name_email_similarity
+1,f001,prev_address_months_count
+2,f002,current_address_months_count
+3,f003,days_since_request
+4,f004,intended_balcon_amount
+...,...,...
+78,f078,intended_balcon_amount__missing_True
+79,f079,bank_months_count__missing_False
+80,f080,bank_months_count__missing_True
+81,f081,session_length_in_minutes__missing_False
+82,f082,session_length_in_minutes__missing_True

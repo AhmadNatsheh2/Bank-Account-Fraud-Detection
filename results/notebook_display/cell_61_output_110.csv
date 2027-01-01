@@ -1,0 +1,14 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,PYTHON_validation_specificity,SPARK_validation_specificity,PYTHON_test_specificity,SPARK_test_specificity
+model,strategy,Unnamed: 2_level_1,Unnamed: 3_level_1,Unnamed: 4_level_1,Unnamed: 5_level_1
+DT,baseline,0.970108,0.975974,0.963004,0.978987
+DT,hybrid,0.971514,0.983395,0.974952,0.984374
+DT,smote,0.972657,0.980163,0.97362,0.981544
+DT,weights,0.976199,0.972198,0.983944,0.975329
+LR,baseline,0.980697,0.980434,0.986291,0.986187
+LR,hybrid,0.989205,0.98914,0.993554,0.993481
+LR,smote,0.979038,0.98095,0.985484,0.986847
+LR,weights,0.985092,0.984586,0.990934,0.990473
+RF,baseline,0.985101,0.987725,0.98299,0.988241
+RF,hybrid,0.98303,0.978926,0.995231,0.984426
+RF,smote,0.980912,0.983658,0.983346,0.985925
+RF,weights,0.979282,0.978017,0.992685,0.985055

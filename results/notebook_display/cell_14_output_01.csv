@@ -1,0 +1,16 @@
+Unnamed: 0,feature,median,robust_center,robust_scale
+0,name_email_similarity,0.499747,0.499747,0.535407
+1,prev_address_months_count,32.0,32.0,1.0
+2,current_address_months_count,53.0,53.0,111.0
+3,days_since_request,0.015307,0.015307,0.019471
+4,intended_balcon_amount,32.60787,32.60787,1.0
+5,zip_count_4w,1361.0,1361.0,1131.0
+6,velocity_6h,5961.190608,5961.190608,4142.132363
+7,velocity_24h,5020.409769,5020.409769,1869.16605
+8,velocity_4w,5117.561726,5117.561726,1089.287331
+9,bank_branch_count_8w,10.0,10.0,28.0
+10,date_of_birth_distinct_emails_4w,9.0,9.0,7.0
+11,credit_risk_score,120.0,120.0,98.0
+12,bank_months_count,15.0,15.0,20.0
+13,proposed_credit_limit,200.0,200.0,310.0
+14,session_length_in_minutes,5.237648,5.237648,5.74452

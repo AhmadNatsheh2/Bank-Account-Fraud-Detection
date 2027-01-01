@@ -1,0 +1,6 @@
+feature,synthetic_missing,inconsistent_values_repaired
+prev_address_months_count,66322,1455
+current_address_months_count,0,0
+intended_balcon_amount,63932,2532
+bank_months_count,29006,6230
+session_length_in_minutes,0,0

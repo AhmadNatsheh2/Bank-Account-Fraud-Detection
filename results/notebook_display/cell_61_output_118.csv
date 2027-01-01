@@ -1,0 +1,25 @@
+Unnamed: 0,engine,model,strategy,train_AP,validation_AP,test_AP
+0,python,LR,baseline,0.139879,0.160687,0.189575
+1,spark,LR,baseline,0.141097,0.163027,0.19235
+2,python,LR,weights,0.137069,0.160958,0.190127
+3,spark,LR,weights,0.136885,0.160895,0.18999
+4,python,LR,smote,0.767111,0.120934,0.145214
+5,spark,LR,smote,0.767273,0.120683,0.145347
+6,python,LR,hybrid,0.755694,0.130771,0.160067
+7,spark,LR,hybrid,0.755854,0.130618,0.160132
+8,python,DT,baseline,0.360409,0.062488,0.068668
+9,spark,DT,baseline,0.264621,0.091626,0.120819
+10,python,DT,weights,0.185204,0.065974,0.056509
+11,spark,DT,weights,0.194052,0.068673,0.069813
+12,python,DT,smote,0.87441,0.069479,0.082719
+13,spark,DT,smote,0.845148,0.082579,0.09186
+14,python,DT,hybrid,0.732663,0.080828,0.08916
+15,spark,DT,hybrid,0.756528,0.093808,0.105298
+16,python,RF,baseline,0.509614,0.159609,0.192197
+17,spark,RF,baseline,0.40181,0.160886,0.193415
+18,python,RF,weights,0.28974,0.126216,0.136813
+19,spark,RF,weights,0.285496,0.130264,0.146661
+20,python,RF,smote,0.876881,0.128542,0.146166
+21,spark,RF,smote,0.855498,0.127778,0.146777
+22,python,RF,hybrid,0.843037,0.109756,0.108368
+23,spark,RF,hybrid,0.843779,0.110506,0.113762

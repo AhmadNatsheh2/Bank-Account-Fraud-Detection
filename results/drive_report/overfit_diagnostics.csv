@@ -1,0 +1,41 @@
+engine,model,trial,params,leaf_group,train_AP,validation_AP,train_minus_validation_AP,potential_overfit_vs_previous,previous_trial
+python,DT,trials/python_DT_baseline_grid_00,"{'max_depth': 5, 'min_samples_leaf': 5}",5,0.07284814528351322,0.07949931793666276,-0.006651172653149545,False,
+python,DT,trials/python_DT_baseline_grid_01,"{'max_depth': 10, 'min_samples_leaf': 5}",5,0.17435370608763823,0.0826223038331959,0.09173140225444233,False,trials/python_DT_baseline_grid_00
+python,DT,trials/python_DT_baseline_grid_02,"{'max_depth': 15, 'min_samples_leaf': 5}",5,0.36040887377833464,0.062487923720801475,0.29792095005753316,True,trials/python_DT_baseline_grid_01
+python,DT,trials/python_DT_baseline_grid_03,"{'max_depth': 20, 'min_samples_leaf': 5}",5,0.5032079258014901,0.045085873554991614,0.4581220522464985,True,trials/python_DT_baseline_grid_02
+python,DT,trials/python_DT_baseline_grid_04,"{'max_depth': 5, 'min_samples_leaf': 20}",20,0.07261497405854,0.08020965337276395,-0.0075946793142239455,False,
+python,DT,trials/python_DT_baseline_grid_05,"{'max_depth': 10, 'min_samples_leaf': 20}",20,0.14951876435104977,0.09630241128491512,0.05321635306613465,False,trials/python_DT_baseline_grid_04
+python,DT,trials/python_DT_baseline_grid_06,"{'max_depth': 15, 'min_samples_leaf': 20}",20,0.23731551610300852,0.07437943954628508,0.16293607655672343,True,trials/python_DT_baseline_grid_05
+python,DT,trials/python_DT_baseline_grid_07,"{'max_depth': 20, 'min_samples_leaf': 20}",20,0.2845669955952621,0.06391962219371417,0.22064737340154794,True,trials/python_DT_baseline_grid_06
+python,DT,trials/python_DT_baseline_grid_08,"{'max_depth': 5, 'min_samples_leaf': 50}",50,0.0714558732519322,0.07944379768855553,-0.007987924436623328,False,
+python,DT,trials/python_DT_baseline_grid_09,"{'max_depth': 10, 'min_samples_leaf': 50}",50,0.13323329687877883,0.10189422670366324,0.031339070175115585,False,trials/python_DT_baseline_grid_08
+python,DT,trials/python_DT_baseline_grid_10,"{'max_depth': 15, 'min_samples_leaf': 50}",50,0.18154313135429187,0.08985594892585415,0.09168718242843772,True,trials/python_DT_baseline_grid_09
+python,DT,trials/python_DT_baseline_grid_11,"{'max_depth': 20, 'min_samples_leaf': 50}",50,0.20112543733851088,0.08396483055635567,0.1171606067821552,True,trials/python_DT_baseline_grid_10
+python,LR,trials/python_LR_baseline_grid_00,{'C': 0.0001},0,0.10799973510152636,0.13187553815223405,-0.02387580305070769,False,
+python,LR,trials/python_LR_baseline_grid_01,{'C': 0.001},0,0.13621131149301208,0.1583603535671554,-0.02214904207414331,False,trials/python_LR_baseline_grid_00
+python,LR,trials/python_LR_baseline_grid_02,{'C': 0.01},0,0.14030650792078703,0.16191593119877357,-0.02160942327798654,False,trials/python_LR_baseline_grid_01
+python,LR,trials/python_LR_baseline_grid_03,{'C': 0.1},0,0.13987541878338056,0.16070026968046203,-0.02082485089708147,False,trials/python_LR_baseline_grid_02
+python,LR,trials/python_LR_baseline_grid_04,{'C': 1.0},0,0.13985030512591368,0.16064281271638028,-0.020792507590466608,False,trials/python_LR_baseline_grid_03
+python,LR,trials/python_LR_baseline_grid_05,{'C': 10.0},0,0.1398474994101308,0.16064489980806484,-0.02079740039793404,False,trials/python_LR_baseline_grid_04
+python,LR,trials/python_LR_baseline_grid_06,{'C': 100.0},0,0.13984765252532094,0.16064693931938231,-0.020799286794061372,False,trials/python_LR_baseline_grid_05
+python,LR,trials/python_LR_baseline_grid_07,{'C': 1000.0},0,0.139847618650092,0.1606468794564178,-0.020799260806325826,False,trials/python_LR_baseline_grid_06
+spark,DT,trials/spark_DT_baseline_grid_00,"{'maxDepth': 5, 'minInstancesPerNode': 5}",5,0.04320726338066798,0.055142197702292825,-0.011934934321624846,False,
+spark,DT,trials/spark_DT_baseline_grid_01,"{'maxDepth': 10, 'minInstancesPerNode': 5}",5,0.11605423156352355,0.08342718209017866,0.032627049473344896,False,trials/spark_DT_baseline_grid_00
+spark,DT,trials/spark_DT_baseline_grid_02,"{'maxDepth': 15, 'minInstancesPerNode': 5}",5,0.26462054748786257,0.09162581902032194,0.17299472846754063,False,trials/spark_DT_baseline_grid_01
+spark,DT,trials/spark_DT_baseline_grid_03,"{'maxDepth': 20, 'minInstancesPerNode': 5}",5,0.3664261746595725,0.07819116837510963,0.28823500628446286,True,trials/spark_DT_baseline_grid_02
+spark,DT,trials/spark_DT_baseline_grid_04,"{'maxDepth': 5, 'minInstancesPerNode': 20}",20,0.04320726338066798,0.055142197702292825,-0.011934934321624846,False,
+spark,DT,trials/spark_DT_baseline_grid_05,"{'maxDepth': 10, 'minInstancesPerNode': 20}",20,0.06702046707344507,0.06424582751041609,0.00277463956302898,False,trials/spark_DT_baseline_grid_04
+spark,DT,trials/spark_DT_baseline_grid_06,"{'maxDepth': 15, 'minInstancesPerNode': 20}",20,0.09452799632930459,0.07856122409739057,0.01596677223191402,False,trials/spark_DT_baseline_grid_05
+spark,DT,trials/spark_DT_baseline_grid_07,"{'maxDepth': 20, 'minInstancesPerNode': 20}",20,0.09945963420562454,0.07749761655595601,0.021962017649668528,True,trials/spark_DT_baseline_grid_06
+spark,DT,trials/spark_DT_baseline_grid_08,"{'maxDepth': 5, 'minInstancesPerNode': 50}",50,0.010252972053701372,0.013405073589231566,-0.003152101535530194,False,
+spark,DT,trials/spark_DT_baseline_grid_09,"{'maxDepth': 10, 'minInstancesPerNode': 50}",50,0.056404257270753176,0.06422977445534314,-0.007825517184589965,False,trials/spark_DT_baseline_grid_08
+spark,DT,trials/spark_DT_baseline_grid_10,"{'maxDepth': 15, 'minInstancesPerNode': 50}",50,0.06624292628951821,0.07033128567642333,-0.004088359386905119,False,trials/spark_DT_baseline_grid_09
+spark,DT,trials/spark_DT_baseline_grid_11,"{'maxDepth': 20, 'minInstancesPerNode': 50}",50,0.06624292628951821,0.07033128567642333,-0.004088359386905119,False,trials/spark_DT_baseline_grid_10
+spark,LR,trials/spark_LR_baseline_grid_00,{'regParam': 1.0},0,0.08219619411741734,0.10236750445042428,-0.02017131033300694,False,
+spark,LR,trials/spark_LR_baseline_grid_01,{'regParam': 0.1},0,0.08560799524701451,0.10626940043957224,-0.020661405192557727,False,trials/spark_LR_baseline_grid_00
+spark,LR,trials/spark_LR_baseline_grid_02,{'regParam': 0.01},0,0.11184065140334389,0.13611541746265743,-0.024274766059313543,False,trials/spark_LR_baseline_grid_01
+spark,LR,trials/spark_LR_baseline_grid_03,{'regParam': 0.001},0,0.13755427777654292,0.15956639875826312,-0.0220121209817202,False,trials/spark_LR_baseline_grid_02
+spark,LR,trials/spark_LR_baseline_grid_04,{'regParam': 0.0001},0,0.14088264323758645,0.16278573132136254,-0.021903088083776084,False,trials/spark_LR_baseline_grid_03
+spark,LR,trials/spark_LR_baseline_grid_05,{'regParam': 1e-05},0,0.14109691745797814,0.16302654004304068,-0.021929622585062536,False,trials/spark_LR_baseline_grid_04
+spark,LR,trials/spark_LR_baseline_grid_06,{'regParam': 1e-06},0,0.1411717821904467,0.16293086248420813,-0.021759080293761418,True,trials/spark_LR_baseline_grid_05
+spark,LR,trials/spark_LR_baseline_grid_07,{'regParam': 0.0},0,0.14117763360055646,0.16284787753716687,-0.021670243936610406,True,trials/spark_LR_baseline_grid_06

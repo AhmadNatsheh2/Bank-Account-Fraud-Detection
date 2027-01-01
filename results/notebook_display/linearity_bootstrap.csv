@@ -1,0 +1,2 @@
+logloss_improvement,CI_95_lower,CI_95_upper,bootstrap_repeats
+0.001334,0.000993,0.001691,300

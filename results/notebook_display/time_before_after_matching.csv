@@ -1,0 +1,7 @@
+comparison,model,python_train_seconds,spark_train_seconds,python_speedup_vs_spark
+matched,DT,130.504512,48.113927,0.368676
+matched,LR,18.285697,32.429047,1.773465
+matched,RF,510.867935,4685.457599,9.171563
+optimized,DT,102.695991,48.113927,0.468508
+optimized,LR,17.889893,32.429047,1.812702
+optimized,RF,372.159312,4685.457599,12.589924
